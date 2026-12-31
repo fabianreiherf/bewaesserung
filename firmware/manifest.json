@@ -1,9 +1,9 @@
 {
   "controller": {
-    "ver": "0.2",
-    "file": "controller-0.2.bin",
-    "size": 994304,
-    "sha256": "a22fae1e1dfe64b9e45c328d71c2d9815f60cca800aaa78473cc6e2e4f69a69a",
-    "notes": "MQTT-Verbindung zur App, Fernupdates, Uhrzeit über Internet"
+    "ver": "0.3",
+    "file": "controller-0.3.bin",
+    "size": 994544,
+    "sha256": "e9f0862db26acee8a50e090cd4b1e5fc347a3420f5e14be75fbeb511f05fcca7",
+    "notes": "Test-Update: Sicherheitsabschaltung – jedes Relais geht spätestens nach 2 Stunden automatisch aus."
   }
 }
