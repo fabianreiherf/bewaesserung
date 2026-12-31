@@ -5,5 +5,12 @@
     "size": 994544,
     "sha256": "e9f0862db26acee8a50e090cd4b1e5fc347a3420f5e14be75fbeb511f05fcca7",
     "notes": "Test-Update: Sicherheitsabschaltung – jedes Relais geht spätestens nach 2 Stunden automatisch aus."
+  },
+  "display": {
+    "ver": "0.28",
+    "file": "display-0.28.bin",
+    "size": 1477648,
+    "sha256": "bc0c1a3abccac63e7e16cf95d69aa632734ed389cdcf3c5b4cbc7f2283a85d6b",
+    "notes": "Test des neuen Fernupdates: erst laden, dann WLAN aus, dann schreiben."
   }
 }
