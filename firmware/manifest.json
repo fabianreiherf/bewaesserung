@@ -1,0 +1,9 @@
+{
+  "controller": {
+    "ver": "0.2",
+    "file": "controller-0.2.bin",
+    "size": 994304,
+    "sha256": "a22fae1e1dfe64b9e45c328d71c2d9815f60cca800aaa78473cc6e2e4f69a69a",
+    "notes": "MQTT-Verbindung zur App, Fernupdates, Uhrzeit über Internet"
+  }
+}
