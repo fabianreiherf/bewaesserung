@@ -5,5 +5,12 @@
     "size": 994544,
     "sha256": "e9f0862db26acee8a50e090cd4b1e5fc347a3420f5e14be75fbeb511f05fcca7",
     "notes": "Test-Update: Sicherheitsabschaltung – jedes Relais geht spätestens nach 2 Stunden automatisch aus."
+  },
+  "display": {
+    "ver": "0.23",
+    "file": "display-0.23.bin",
+    "size": 1483504,
+    "sha256": "cb55e451df0c375dbd24e055ccc9fc53088b713a15db59be1887bbd72d4b09e9",
+    "notes": "Test-Update: sucht selbst alle 6 Stunden nach Updates, blauer Punkt am Zahnrad = Update verfügbar."
   }
 }
