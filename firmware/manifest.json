@@ -7,10 +7,10 @@
     "notes": "Test-Update: Sicherheitsabschaltung – jedes Relais geht spätestens nach 2 Stunden automatisch aus."
   },
   "display": {
-    "ver": "0.25",
-    "file": "display-0.25.bin",
+    "ver": "0.26",
+    "file": "display-0.26.bin",
     "size": 1485872,
-    "sha256": "df736f5bd34f4e5f42cd6afe8ddb77295e30d8c82865fa205fe8e72a1844891a",
-    "notes": "Ruhige Update-Anzeige, Funkmodul wird vor dem Neustart sauber gestoppt, Anzeige des letzten Neustart-Grunds."
+    "sha256": "54ecf2a2078b3d5b2f49abe74f02de430adccaa1c3a75dfb4945c8350698717f",
+    "notes": "Test-Update: prüft, ob WLAN nach einem Fernupdate stabil bleibt."
   }
 }
