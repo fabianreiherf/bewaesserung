@@ -7,10 +7,10 @@
     "notes": "Test-Update: Sicherheitsabschaltung – jedes Relais geht spätestens nach 2 Stunden automatisch aus."
   },
   "display": {
-    "ver": "0.23",
-    "file": "display-0.23.bin",
-    "size": 1483504,
-    "sha256": "cb55e451df0c375dbd24e055ccc9fc53088b713a15db59be1887bbd72d4b09e9",
-    "notes": "Test-Update: sucht selbst alle 6 Stunden nach Updates, blauer Punkt am Zahnrad = Update verfügbar."
+    "ver": "0.24",
+    "file": "display-0.24.bin",
+    "size": 1484096,
+    "sha256": "570e2b0f10504086d02bdbb289ecc5e61f653a12e6c9477a649061634bacbf7b",
+    "notes": "Während eines Updates: ruhiger schwarzer Bildschirm mit Fortschrittsbalken und gedimmtem Licht statt Flackern."
   }
 }
