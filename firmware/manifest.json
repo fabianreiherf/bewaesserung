@@ -7,10 +7,10 @@
     "notes": "Test-Update: Sicherheitsabschaltung – jedes Relais geht spätestens nach 2 Stunden automatisch aus."
   },
   "display": {
-    "ver": "0.36",
-    "file": "display-0.36.bin",
-    "size": 1481264,
-    "sha256": "532cf91bafbddbae7d85fe1c76c2bdf095326164664cba38473397f81927654a",
-    "notes": "Nächste Regner blinken als ganze gelbe Kreise statt nur mit der Zahl."
+    "ver": "0.37",
+    "file": "display-0.37.bin",
+    "size": 1483312,
+    "sha256": "041a9455d903fbecde4f1aceecdf06b4deb980914ff7f29d57f3b449c54b6230",
+    "notes": "Demo „Tank leer“: Tank-Karte antippen – Pause bei 1.500 l, automatisch weiter ab 4.000 l."
   }
 }
