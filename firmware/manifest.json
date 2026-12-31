@@ -5,12 +5,5 @@
     "size": 994544,
     "sha256": "e9f0862db26acee8a50e090cd4b1e5fc347a3420f5e14be75fbeb511f05fcca7",
     "notes": "Test-Update: Sicherheitsabschaltung – jedes Relais geht spätestens nach 2 Stunden automatisch aus."
-  },
-  "display": {
-    "ver": "0.30",
-    "file": "display-0.30.bin",
-    "size": 1478416,
-    "sha256": "6390f30ac603c86093519b891618fce25608c708efa2b5bc0139049baa56e156",
-    "notes": "Test: WLAN-Chip startet nach Updates sauber neu."
   }
 }
