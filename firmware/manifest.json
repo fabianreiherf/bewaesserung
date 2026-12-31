@@ -7,10 +7,10 @@
     "notes": "Test-Update: Sicherheitsabschaltung – jedes Relais geht spätestens nach 2 Stunden automatisch aus."
   },
   "display": {
-    "ver": "0.28",
-    "file": "display-0.28.bin",
-    "size": 1477648,
-    "sha256": "bc0c1a3abccac63e7e16cf95d69aa632734ed389cdcf3c5b4cbc7f2283a85d6b",
-    "notes": "Test des neuen Fernupdates: erst laden, dann WLAN aus, dann schreiben."
+    "ver": "0.30",
+    "file": "display-0.30.bin",
+    "size": 1478416,
+    "sha256": "6390f30ac603c86093519b891618fce25608c708efa2b5bc0139049baa56e156",
+    "notes": "Test: WLAN-Chip startet nach Updates sauber neu."
   }
 }
