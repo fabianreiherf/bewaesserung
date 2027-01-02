@@ -7,10 +7,10 @@
     "notes": "Test-Update: Sicherheitsabschaltung – jedes Relais geht spätestens nach 2 Stunden automatisch aus."
   },
   "display": {
-    "ver": "0.37",
-    "file": "display-0.37.bin",
-    "size": 1483312,
-    "sha256": "041a9455d903fbecde4f1aceecdf06b4deb980914ff7f29d57f3b449c54b6230",
-    "notes": "Demo „Tank leer“: Tank-Karte antippen – Pause bei 1.500 l, automatisch weiter ab 4.000 l."
+    "ver": "0.38",
+    "file": "display-0.38.bin",
+    "size": 1652800,
+    "sha256": "16aba4a5570b05a5f28487ea612be7654618f6937e936a15b33495abe31eaae6",
+    "notes": "Neuer Sperrbildschirm: nach 2 Min. mit Wappen, Uhr und laufendem Programm. Zum Testen: Einstellungen, „Sperrbildschirm zeigen“."
   }
 }
